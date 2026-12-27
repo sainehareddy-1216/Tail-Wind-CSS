@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Interview Questions</title>
+</head>
+<body>
+    
+<h1>JavaScript Interview Questions</h1>
+<script>
+
+// 1. Difference between == and ===
+let a1 = 10;
+let b1 = "10";
+console.log("Q1:", a1 == b1);
+
+
+// 2. Strict equality operator
+let a2 = 10;
+let b2 = "10";
+console.log("Q2:", a2 === b2);
+
+
+// 3. Type conversion using +
+let a3 = 10;
+let b3 = "20";
+console.log("Q3:", a3 + b3);
+
+
+// 4. Type conversion using -
+let a4 = "20";
+let b4 = 10;
+console.log("Q4:", a4 - b4);
+
+
+// 5. typeof operator
+let a5 = null;
+console.log("Q5:", typeof a5);
+
+
+// 6. Undefined variable
+let a6;
+console.log("Q6:", a6);
+
+
+// 7. Truthy and falsy values
+console.log("Q7:", Boolean(0), Boolean(""), Boolean("Hello"));
+
+
+// 8. Difference between null and undefined
+let a8 = null;
+let b8;
+console.log("Q8:", a8 == b8);
+
+
+// 9. Addition and string concatenation
+console.log("Q9:", 10 + 20 + "30");
+
+
+// 10. String concatenation
+console.log("Q10:", "10" + 20 + 30);
+
+
+// 11. var redeclaration
+var a11 = 10;
+var a11 = 20;
+console.log("Q11:", a11);
+
+
+// 12. let reassignment
+let a12 = 10;
+a12 = 20;
+console.log("Q12:", a12);
+
+
+// 13. const and array modification
+const arr13 = [10, 20, 30];
+arr13.push(40);
+console.log("Q13:", arr13);
+
+
+// 14. Hoisting using var
+console.log("Q14:", a14);
+var a14 = 50;
+
+
+// 15. Function hoisting
+greet15();
+function greet15() {
+    console.log("Q15: Hello");
+}
+
+
+// 16. Block scope using let
+let a16 = 10;
+{
+    let a16 = 20;
+    console.log("Q16:", a16);
+}
+console.log("Q16:", a16);
+
+
+// 17. Global and local scope
+let a17 = 10;
+function test17() {
+    let a17 = 30;
+    console.log("Q17:", a17);
+}
+test17();
+console.log("Q17:", a17);
+
+
+// 18. Post increment
+let a18 = 10;
+console.log("Q18:", a18++);
+console.log("Q18:", a18);
+
+
+// 19. Pre increment
+let a19 = 10;
+console.log("Q19:", ++a19);
+
+
+// 20. Logical AND operator
+console.log("Q20:", 10 > 5 && 20 > 15);
+
+
+// 21. Logical OR operator
+console.log("Q21:", 10 < 5 || 20 > 15);
+
+
+// 22. Ternary operator
+let age22 = 20;
+console.log("Q22:", age22 >= 18 ? "Adult" : "Minor");
+
+
+// 23. Array index
+let arr23 = [10, 20, 30, 40];
+console.log("Q23:", arr23[2]);
+
+
+// 24. Array push()
+let arr24 = [1, 2, 3];
+arr24.push(4);
+console.log("Q24:", arr24);
+
+
+// 25. Array pop()
+let arr25 = [1, 2, 3, 4];
+arr25.pop();
+console.log("Q25:", arr25);
+
+
+// 26. Array map()
+let arr26 = [1, 2, 3];
+let result26 = arr26.map(x => x * 2);
+console.log("Q26:", result26);
+
+
+// 27. Array filter()
+let arr27 = [10, 20, 30, 40];
+let result27 = arr27.filter(x => x > 20);
+console.log("Q27:", result27);
+
+
+// 28. Array reduce()
+let arr28 = [1, 2, 3, 4];
+let result28 = arr28.reduce((sum, x) => sum + x, 0);
+console.log("Q28:", result28);
+
+
+// 29. forEach() method
+let arr29 = [10, 20, 30];
+arr29.forEach(x => console.log("Q29:", x));
+
+
+// 30. Remove duplicate elements
+let arr30 = [1, 2, 2, 3, 3, 4];
+console.log("Q30:", [...new Set(arr30)]);
+
+
+// 31. String reverse
+let str31 = "hello";
+console.log("Q31:", str31.split("").reverse().join(""));
+
+
+// 32. Template literals
+let name32 = "Neha";
+let age32 = 19;
+console.log("Q32:", `My name is ${name32}, age ${age32}`);
+
+
+// 33. Array destructuring
+let arr33 = [10, 20, 30];
+let [x33, y33] = arr33;
+console.log("Q33:", x33, y33);
+
+
+// 34. Object destructuring
+let student34 = { name: "Neha", age: 19 };
+let { name, age } = student34;
+console.log("Q34:", name, age);
+
+
+// 35. Spread operator
+let arr35 = [1, 2, 3];
+let newArr35 = [...arr35, 4, 5];
+console.log("Q35:", newArr35);
+
+
+// 36. Rest parameters
+function add36(...numbers) {
+    return numbers.reduce((sum, n) => sum + n, 0);
+}
+console.log("Q36:", add36(10, 20, 30));
+
+
+// 37. Arrow function
+let add37 = (a, b) => a + b;
+console.log("Q37:", add37(10, 20));
+
+
+// 38. Callback function
+function greet38(name, callback) {
+    callback(name);
+}
+greet38("Neha", name => console.log("Q38: Hello", name));
+
+
+// 39. Promise and then()
+let promise39 = new Promise((resolve, reject) => {
+    resolve("Success");
+});
+promise39.then(result => console.log("Q39:", result));
+
+
+// 40. JavaScript Event Loop
+console.log("Q40: Start");
+
+setTimeout(() => {
+    console.log("Q40: Timeout");
+}, 0);
+
+Promise.resolve().then(() => {
+    console.log("Q40: Promise");
+});
+
+console.log("Q40: End");
+
+</script>
+
+</body>
+</html>
+
